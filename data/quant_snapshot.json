@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-03T21:07:18Z",
+  "generatedAtUtc": "2026-12-04T10:46:07Z",
   "asOf": "2026-12-03",
   "ticker": {
     "AAPL": {
@@ -11,8 +11,8 @@
       "ueberSma200": true,
       "atr14": 7.29,
       "atrPct": 2.1,
-      "volRatio": 0.7,
-      "dollarVol20dMio": 15406.2
+      "volRatio": 0.75,
+      "dollarVol20dMio": 15445.0
     },
     "MSFT": {
       "close": 467.11,
@@ -23,8 +23,8 @@
       "ueberSma200": true,
       "atr14": 15.76,
       "atrPct": 3.37,
-      "volRatio": 0.67,
-      "dollarVol20dMio": 13114.7
+      "volRatio": 0.72,
+      "dollarVol20dMio": 13151.3
     },
     "NVDA": {
       "close": 150.57,
@@ -35,8 +35,8 @@
       "ueberSma200": false,
       "atr14": 12.85,
       "atrPct": 8.53,
-      "volRatio": 0.67,
-      "dollarVol20dMio": 57039.3
+      "volRatio": 0.7,
+      "dollarVol20dMio": 57108.0
     },
     "AMZN": {
       "close": 258.78,
@@ -47,8 +47,8 @@
       "ueberSma200": true,
       "atr14": 10.32,
       "atrPct": 3.99,
-      "volRatio": 0.71,
-      "dollarVol20dMio": 12264.0
+      "volRatio": 0.73,
+      "dollarVol20dMio": 12279.3
     },
     "GOOGL": {
       "close": 291.71,
@@ -59,8 +59,8 @@
       "ueberSma200": false,
       "atr14": 12.13,
       "atrPct": 4.16,
-      "volRatio": 0.56,
-      "dollarVol20dMio": 11102.4
+      "volRatio": 0.72,
+      "dollarVol20dMio": 11194.8
     },
     "META": {
       "close": 627.51,
@@ -71,8 +71,8 @@
       "ueberSma200": true,
       "atr14": 24.72,
       "atrPct": 3.94,
-      "volRatio": 0.62,
-      "dollarVol20dMio": 9753.1
+      "volRatio": 0.67,
+      "dollarVol20dMio": 9778.5
     },
     "AVGO": {
       "close": 344.08,
@@ -83,8 +83,8 @@
       "ueberSma200": false,
       "atr14": 19.55,
       "atrPct": 5.68,
-      "volRatio": 0.45,
-      "dollarVol20dMio": 11081.8
+      "volRatio": 0.51,
+      "dollarVol20dMio": 11115.0
     },
     "TSLA": {
       "close": 424.76,
@@ -95,95 +95,95 @@
       "ueberSma200": true,
       "atr14": 19.34,
       "atrPct": 4.55,
-      "volRatio": 0.66,
-      "dollarVol20dMio": 14575.4
+      "volRatio": 0.72,
+      "dollarVol20dMio": 14621.2
     },
     "BRK-B": {
-      "close": 574.63,
+      "close": 574.46,
       "datum": "2026-12-03",
       "mom12_1": 14.99,
-      "dist52wHochPct": -3.73,
+      "dist52wHochPct": -3.76,
       "sma200": 505.58,
       "ueberSma200": true,
       "atr14": 8.07,
       "atrPct": 1.4,
-      "volRatio": 0.51,
-      "dollarVol20dMio": 2941.8
+      "volRatio": 0.69,
+      "dollarVol20dMio": 2968.0
     },
     "LLY": {
-      "close": 1390.82,
+      "close": 1390.95,
       "datum": "2026-12-03",
       "mom12_1": 37.19,
-      "dist52wHochPct": -5.72,
+      "dist52wHochPct": -5.71,
       "sma200": 1132.16,
       "ueberSma200": true,
       "atr14": 38.99,
       "atrPct": 2.8,
-      "volRatio": 0.65,
-      "dollarVol20dMio": 4363.7
+      "volRatio": 0.84,
+      "dollarVol20dMio": 4406.4
     },
     "JPM": {
-      "close": 320.95,
+      "close": 320.91,
       "datum": "2026-12-03",
       "mom12_1": 12.81,
-      "dist52wHochPct": -12.43,
+      "dist52wHochPct": -12.44,
       "sma200": 325.55,
       "ueberSma200": false,
       "atr14": 7.73,
       "atrPct": 2.41,
-      "volRatio": 0.62,
-      "dollarVol20dMio": 2234.5
+      "volRatio": 0.87,
+      "dollarVol20dMio": 2263.9
     },
     "V": {
-      "close": 430.14,
+      "close": 430.33,
       "datum": "2026-12-03",
       "mom12_1": 32.45,
-      "dist52wHochPct": -2.73,
+      "dist52wHochPct": -2.69,
       "sma200": 353.18,
       "ueberSma200": true,
       "atr14": 8.66,
       "atrPct": 2.01,
-      "volRatio": 0.64,
-      "dollarVol20dMio": 3096.8
+      "volRatio": 0.77,
+      "dollarVol20dMio": 3119.8
     },
     "MA": {
-      "close": 666.77,
+      "close": 666.83,
       "datum": "2026-12-03",
       "mom12_1": 21.48,
-      "dist52wHochPct": -2.23,
+      "dist52wHochPct": -2.22,
       "sma200": 549.4,
       "ueberSma200": true,
-      "atr14": 13.48,
+      "atr14": 13.49,
       "atrPct": 2.02,
-      "volRatio": 0.62,
-      "dollarVol20dMio": 1951.4
+      "volRatio": 0.82,
+      "dollarVol20dMio": 1971.8
     },
     "UNH": {
-      "close": 363.01,
+      "close": 362.97,
       "datum": "2026-12-03",
       "mom12_1": 20.51,
-      "dist52wHochPct": -21.36,
+      "dist52wHochPct": -21.37,
       "sma200": 371.26,
       "ueberSma200": false,
       "atr14": 16.06,
       "atrPct": 4.42,
-      "volRatio": 0.66,
-      "dollarVol20dMio": 2799.7
+      "volRatio": 0.87,
+      "dollarVol20dMio": 2830.0
     },
     "XOM": {
-      "close": 161.36,
+      "close": 161.37,
       "datum": "2026-12-03",
       "mom12_1": 43.69,
-      "dist52wHochPct": -14.4,
+      "dist52wHochPct": -14.39,
       "sma200": 157.24,
       "ueberSma200": true,
       "atr14": 3.44,
       "atrPct": 2.13,
-      "volRatio": 0.43,
-      "dollarVol20dMio": 2334.1
+      "volRatio": 0.69,
+      "dollarVol20dMio": 2366.0
     },
     "CVX": {
-      "close": 212.34,
+      "close": 212.33,
       "datum": "2026-12-03",
       "mom12_1": 43.12,
       "dist52wHochPct": -10.21,
@@ -191,20 +191,20 @@
       "ueberSma200": true,
       "atr14": 4.49,
       "atrPct": 2.11,
-      "volRatio": 0.43,
-      "dollarVol20dMio": 1788.2
+      "volRatio": 0.61,
+      "dollarVol20dMio": 1804.3
     },
     "HD": {
-      "close": 354.72,
+      "close": 354.87,
       "datum": "2026-12-03",
       "mom12_1": -0.69,
-      "dist52wHochPct": -10.79,
+      "dist52wHochPct": -10.75,
       "sma200": 330.43,
       "ueberSma200": true,
       "atr14": 8.64,
-      "atrPct": 2.44,
-      "volRatio": 0.42,
-      "dollarVol20dMio": 1850.3
+      "atrPct": 2.43,
+      "volRatio": 0.6,
+      "dollarVol20dMio": 1869.2
     },
     "COST": {
       "close": 1095.26,
@@ -215,8 +215,8 @@
       "ueberSma200": true,
       "atr14": 17.74,
       "atrPct": 1.62,
-      "volRatio": 0.72,
-      "dollarVol20dMio": 2928.5
+      "volRatio": 0.75,
+      "dollarVol20dMio": 2933.4
     },
     "WMT": {
       "close": 126.04,
@@ -227,11 +227,11 @@
       "ueberSma200": true,
       "atr14": 2.8,
       "atrPct": 2.22,
-      "volRatio": 0.56,
-      "dollarVol20dMio": 3185.1
+      "volRatio": 0.59,
+      "dollarVol20dMio": 3189.4
     },
     "PG": {
-      "close": 175.14,
+      "close": 175.15,
       "datum": "2026-12-03",
       "mom12_1": 14.05,
       "dist52wHochPct": -0.13,
@@ -239,23 +239,23 @@
       "ueberSma200": true,
       "atr14": 2.74,
       "atrPct": 1.56,
-      "volRatio": 0.81,
-      "dollarVol20dMio": 1638.1
+      "volRatio": 1.14,
+      "dollarVol20dMio": 1666.8
     },
     "JNJ": {
-      "close": 264.3,
+      "close": 264.38,
       "datum": "2026-12-03",
       "mom12_1": 34.57,
-      "dist52wHochPct": -8.94,
+      "dist52wHochPct": -8.91,
       "sma200": 251.98,
       "ueberSma200": true,
       "atr14": 6.2,
       "atrPct": 2.35,
-      "volRatio": 0.48,
-      "dollarVol20dMio": 2190.7
+      "volRatio": 0.69,
+      "dollarVol20dMio": 2215.0
     },
     "ABBV": {
-      "close": 285.58,
+      "close": 285.6,
       "datum": "2026-12-03",
       "mom12_1": 28.05,
       "dist52wHochPct": -5.74,
@@ -263,23 +263,23 @@
       "ueberSma200": true,
       "atr14": 6.76,
       "atrPct": 2.37,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 1579.2
+      "volRatio": 0.7,
+      "dollarVol20dMio": 1593.4
     },
     "MRK": {
-      "close": 142.73,
+      "close": 142.75,
       "datum": "2026-12-03",
       "mom12_1": 47.02,
-      "dist52wHochPct": -9.04,
+      "dist52wHochPct": -9.03,
       "sma200": 130.06,
       "ueberSma200": true,
       "atr14": 4.4,
       "atrPct": 3.08,
-      "volRatio": 0.51,
-      "dollarVol20dMio": 1472.9
+      "volRatio": 0.71,
+      "dollarVol20dMio": 1488.6
     },
     "ORCL": {
-      "close": 107.68,
+      "close": 107.69,
       "datum": "2026-12-03",
       "mom12_1": -40.44,
       "dist52wHochPct": -56.97,
@@ -287,20 +287,20 @@
       "ueberSma200": false,
       "atr14": 7.17,
       "atrPct": 6.66,
-      "volRatio": 0.8,
-      "dollarVol20dMio": 3247.6
+      "volRatio": 0.88,
+      "dollarVol20dMio": 3262.2
     },
     "CRM": {
-      "close": 183.14,
+      "close": 182.88,
       "datum": "2026-12-03",
       "mom12_1": -4.86,
-      "dist52wHochPct": -31.95,
+      "dist52wHochPct": -32.04,
       "sma200": 197.89,
       "ueberSma200": false,
       "atr14": 9.53,
-      "atrPct": 5.2,
-      "volRatio": 2.76,
-      "dollarVol20dMio": 1570.5
+      "atrPct": 5.21,
+      "volRatio": 2.91,
+      "dollarVol20dMio": 1582.4
     },
     "ADBE": {
       "close": 217.81,
@@ -311,8 +311,8 @@
       "ueberSma200": false,
       "atr14": 8.5,
       "atrPct": 3.9,
-      "volRatio": 0.98,
-      "dollarVol20dMio": 838.5
+      "volRatio": 1.04,
+      "dollarVol20dMio": 841.3
     },
     "AMD": {
       "close": 490.43,
@@ -321,10 +321,10 @@
       "dist52wHochPct": -25.53,
       "sma200": 439.13,
       "ueberSma200": true,
-      "atr14": 43.47,
-      "atrPct": 8.86,
-      "volRatio": 0.6,
-      "dollarVol20dMio": 22027.3
+      "atr14": 43.48,
+      "atrPct": 8.87,
+      "volRatio": 0.63,
+      "dollarVol20dMio": 22055.2
     },
     "QCOM": {
       "close": 169.03,
@@ -335,8 +335,8 @@
       "ueberSma200": false,
       "atr14": 9.33,
       "atrPct": 5.52,
-      "volRatio": 0.57,
-      "dollarVol20dMio": 2498.8
+      "volRatio": 0.58,
+      "dollarVol20dMio": 2500.9
     },
     "TXN": {
       "close": 294.63,
@@ -347,8 +347,8 @@
       "ueberSma200": true,
       "atr14": 17.77,
       "atrPct": 6.03,
-      "volRatio": 0.58,
-      "dollarVol20dMio": 2622.8
+      "volRatio": 0.62,
+      "dollarVol20dMio": 2628.6
     },
     "INTC": {
       "close": 63.06,
@@ -359,8 +359,8 @@
       "ueberSma200": false,
       "atr14": 4.46,
       "atrPct": 7.07,
-      "volRatio": 0.77,
-      "dollarVol20dMio": 8099.5
+      "volRatio": 0.78,
+      "dollarVol20dMio": 8105.9
     },
     "NFLX": {
       "close": 59.78,
@@ -371,20 +371,20 @@
       "ueberSma200": false,
       "atr14": 1.9,
       "atrPct": 3.17,
-      "volRatio": 0.85,
-      "dollarVol20dMio": 2243.5
+      "volRatio": 0.88,
+      "dollarVol20dMio": 2246.7
     },
     "DIS": {
-      "close": 129.93,
+      "close": 129.95,
       "datum": "2026-12-03",
       "mom12_1": 12.49,
-      "dist52wHochPct": -1.3,
+      "dist52wHochPct": -1.28,
       "sma200": 104.88,
       "ueberSma200": true,
-      "atr14": 3.38,
-      "atrPct": 2.61,
-      "volRatio": 0.68,
-      "dollarVol20dMio": 1537.6
+      "atr14": 3.39,
+      "atrPct": 2.6,
+      "volRatio": 1.02,
+      "dollarVol20dMio": 1565.1
     },
     "CMCSA": {
       "close": 24.91,
@@ -395,8 +395,8 @@
       "ueberSma200": false,
       "atr14": 0.61,
       "atrPct": 2.46,
-      "volRatio": 0.72,
-      "dollarVol20dMio": 650.1
+      "volRatio": 0.78,
+      "dollarVol20dMio": 652.2
     },
     "PEP": {
       "close": 139.51,
@@ -407,44 +407,44 @@
       "ueberSma200": false,
       "atr14": 3.08,
       "atrPct": 2.21,
-      "volRatio": 0.72,
-      "dollarVol20dMio": 1263.8
+      "volRatio": 0.8,
+      "dollarVol20dMio": 1268.8
     },
     "KO": {
-      "close": 94.83,
+      "close": 94.85,
       "datum": "2026-12-03",
       "mom12_1": 35.29,
-      "dist52wHochPct": -5.7,
+      "dist52wHochPct": -5.68,
       "sma200": 84.58,
       "ueberSma200": true,
       "atr14": 1.84,
       "atrPct": 1.94,
-      "volRatio": 0.57,
-      "dollarVol20dMio": 1938.1
+      "volRatio": 0.71,
+      "dollarVol20dMio": 1952.3
     },
     "MCD": {
-      "close": 281.09,
+      "close": 281.0,
       "datum": "2026-12-03",
       "mom12_1": -8.93,
-      "dist52wHochPct": -17.75,
+      "dist52wHochPct": -17.78,
       "sma200": 278.37,
       "ueberSma200": true,
       "atr14": 5.81,
       "atrPct": 2.07,
-      "volRatio": 0.68,
-      "dollarVol20dMio": 1400.0
+      "volRatio": 0.98,
+      "dollarVol20dMio": 1421.6
     },
     "NKE": {
-      "close": 36.05,
+      "close": 36.07,
       "datum": "2026-12-03",
       "mom12_1": -38.32,
-      "dist52wHochPct": -47.86,
+      "dist52wHochPct": -47.83,
       "sma200": 43.02,
       "ueberSma200": false,
       "atr14": 1.68,
       "atrPct": 4.67,
-      "volRatio": 0.7,
-      "dollarVol20dMio": 893.5
+      "volRatio": 0.9,
+      "dollarVol20dMio": 903.3
     },
     "SBUX": {
       "close": 109.4,
@@ -455,80 +455,80 @@
       "ueberSma200": true,
       "atr14": 2.77,
       "atrPct": 2.53,
-      "volRatio": 0.66,
-      "dollarVol20dMio": 869.1
+      "volRatio": 0.68,
+      "dollarVol20dMio": 869.8
     },
     "TMO": {
-      "close": 694.79,
+      "close": 694.51,
       "datum": "2026-12-03",
       "mom12_1": 21.66,
-      "dist52wHochPct": -4.5,
+      "dist52wHochPct": -4.54,
       "sma200": 564.97,
       "ueberSma200": true,
-      "atr14": 18.01,
+      "atr14": 18.02,
       "atrPct": 2.59,
-      "volRatio": 0.74,
-      "dollarVol20dMio": 1310.8
+      "volRatio": 1.1,
+      "dollarVol20dMio": 1335.4
     },
     "ABT": {
-      "close": 102.07,
+      "close": 102.11,
       "datum": "2026-12-03",
       "mom12_1": -7.81,
-      "dist52wHochPct": -21.27,
+      "dist52wHochPct": -21.24,
       "sma200": 101.18,
       "ueberSma200": true,
       "atr14": 2.95,
       "atrPct": 2.89,
-      "volRatio": 1.1,
-      "dollarVol20dMio": 772.6
+      "volRatio": 1.27,
+      "dollarVol20dMio": 780.1
     },
     "CAT": {
-      "close": 596.19,
+      "close": 596.11,
       "datum": "2026-12-03",
       "mom12_1": -0.03,
-      "dist52wHochPct": -44.46,
+      "dist52wHochPct": -44.47,
       "sma200": 796.58,
       "ueberSma200": false,
       "atr14": 25.81,
       "atrPct": 4.33,
-      "volRatio": 0.51,
-      "dollarVol20dMio": 2193.5
+      "volRatio": 0.92,
+      "dollarVol20dMio": 2239.6
     },
     "DE": {
-      "close": 665.78,
+      "close": 665.79,
       "datum": "2026-12-03",
       "mom12_1": 40.41,
       "dist52wHochPct": -7.69,
       "sma200": 616.88,
       "ueberSma200": true,
-      "atr14": 24.3,
+      "atr14": 24.32,
       "atrPct": 3.65,
-      "volRatio": 0.6,
-      "dollarVol20dMio": 958.2
+      "volRatio": 0.72,
+      "dollarVol20dMio": 964.5
     },
     "BA": {
-      "close": 173.53,
+      "close": 173.57,
       "datum": "2026-12-03",
       "mom12_1": -12.61,
-      "dist52wHochPct": -31.78,
+      "dist52wHochPct": -31.76,
       "sma200": 208.59,
       "ueberSma200": false,
       "atr14": 5.02,
       "atrPct": 2.89,
-      "volRatio": 0.7,
-      "dollarVol20dMio": 1195.0
+      "volRatio": 0.84,
+      "dollarVol20dMio": 1203.7
     },
     "GE": {
-      "close": 339.46,
+      "close": 339.54,
       "datum": "2026-12-03",
       "mom12_1": 14.2,
-      "dist52wHochPct": -12.7,
+      "dist52wHochPct": -12.68,
       "sma200": 324.6,
       "ueberSma200": true,
       "atr14": 9.13,
       "atrPct": 2.69,
-      "volRatio": 0.88,
-      "dollarVol20dMio": 1376.1
+      "volRatio": 1.24,
+      "dollarVol20dMio": 1402.6
     },
     "HON": {
       "close": 237.32,
@@ -539,44 +539,44 @@
       "ueberSma200": true,
       "atr14": 7.12,
       "atrPct": 3.0,
-      "volRatio": 0.93,
-      "dollarVol20dMio": 655.7
+      "volRatio": 1.13,
+      "dollarVol20dMio": 662.9
     },
     "UNP": {
-      "close": 301.85,
+      "close": 301.96,
       "datum": "2026-12-03",
       "mom12_1": 31.16,
-      "dist52wHochPct": -4.47,
+      "dist52wHochPct": -4.44,
       "sma200": 276.81,
       "ueberSma200": true,
-      "atr14": 6.58,
+      "atr14": 6.59,
       "atrPct": 2.18,
-      "volRatio": 0.57,
-      "dollarVol20dMio": 939.9
+      "volRatio": 0.87,
+      "dollarVol20dMio": 955.1
     },
     "UPS": {
-      "close": 119.1,
+      "close": 119.13,
       "datum": "2026-12-03",
       "mom12_1": 16.39,
-      "dist52wHochPct": -2.7,
+      "dist52wHochPct": -2.68,
       "sma200": 104.54,
       "ueberSma200": true,
-      "atr14": 2.6,
+      "atr14": 2.61,
       "atrPct": 2.19,
-      "volRatio": 0.69,
-      "dollarVol20dMio": 673.4
+      "volRatio": 0.87,
+      "dollarVol20dMio": 679.7
     },
     "RTX": {
-      "close": 205.42,
+      "close": 205.49,
       "datum": "2026-12-03",
       "mom12_1": 17.8,
-      "dist52wHochPct": -9.46,
+      "dist52wHochPct": -9.43,
       "sma200": 195.16,
       "ueberSma200": true,
       "atr14": 4.22,
       "atrPct": 2.05,
-      "volRatio": 0.56,
-      "dollarVol20dMio": 883.5
+      "volRatio": 0.9,
+      "dollarVol20dMio": 899.4
     },
     "LMT": {
       "close": 618.28,
@@ -587,44 +587,44 @@
       "ueberSma200": true,
       "atr14": 15.05,
       "atrPct": 2.43,
-      "volRatio": 0.76,
-      "dollarVol20dMio": 730.8
+      "volRatio": 1.18,
+      "dollarVol20dMio": 747.3
     },
     "NOC": {
-      "close": 585.78,
+      "close": 585.63,
       "datum": "2026-12-03",
       "mom12_1": -5.05,
-      "dist52wHochPct": -24.32,
-      "sma200": 575.26,
+      "dist52wHochPct": -24.34,
+      "sma200": 575.25,
       "ueberSma200": true,
       "atr14": 13.3,
       "atrPct": 2.27,
-      "volRatio": 0.88,
-      "dollarVol20dMio": 460.2
+      "volRatio": 1.21,
+      "dollarVol20dMio": 468.2
     },
     "GS": {
-      "close": 843.05,
+      "close": 842.57,
       "datum": "2026-12-03",
       "mom12_1": 10.93,
-      "dist52wHochPct": -26.94,
-      "sma200": 950.0,
+      "dist52wHochPct": -26.99,
+      "sma200": 949.99,
       "ueberSma200": false,
       "atr14": 29.61,
       "atrPct": 3.51,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 2140.8
+      "volRatio": 0.7,
+      "dollarVol20dMio": 2158.3
     },
     "MS": {
-      "close": 173.71,
+      "close": 173.73,
       "datum": "2026-12-03",
       "mom12_1": 11.66,
-      "dist52wHochPct": -25.21,
+      "dist52wHochPct": -25.2,
       "sma200": 194.3,
       "ueberSma200": false,
       "atr14": 5.81,
       "atrPct": 3.34,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 1134.7
+      "volRatio": 0.67,
+      "dollarVol20dMio": 1142.9
     },
     "BAC": {
       "close": 47.49,
@@ -635,23 +635,23 @@
       "ueberSma200": false,
       "atr14": 1.13,
       "atrPct": 2.39,
-      "volRatio": 0.86,
-      "dollarVol20dMio": 1624.2
+      "volRatio": 1.14,
+      "dollarVol20dMio": 1648.4
     },
     "WFC": {
-      "close": 81.01,
+      "close": 81.06,
       "datum": "2026-12-03",
       "mom12_1": -2.15,
-      "dist52wHochPct": -17.13,
+      "dist52wHochPct": -17.08,
       "sma200": 82.86,
       "ueberSma200": false,
       "atr14": 2.14,
       "atrPct": 2.64,
-      "volRatio": 0.87,
-      "dollarVol20dMio": 883.0
+      "volRatio": 1.06,
+      "dollarVol20dMio": 892.7
     },
     "C": {
-      "close": 117.61,
+      "close": 117.62,
       "datum": "2026-12-03",
       "mom12_1": 16.89,
       "dist52wHochPct": -20.51,
@@ -659,44 +659,44 @@
       "ueberSma200": false,
       "atr14": 3.41,
       "atrPct": 2.9,
-      "volRatio": 0.59,
-      "dollarVol20dMio": 1229.7
+      "volRatio": 0.78,
+      "dollarVol20dMio": 1242.1
     },
     "BLK": {
-      "close": 1157.05,
+      "close": 1158.36,
       "datum": "2026-12-03",
       "mom12_1": 13.38,
-      "dist52wHochPct": -6.85,
+      "dist52wHochPct": -6.74,
       "sma200": 1072.16,
       "ueberSma200": true,
       "atr14": 32.4,
       "atrPct": 2.8,
-      "volRatio": 0.65,
-      "dollarVol20dMio": 724.9
+      "volRatio": 1.13,
+      "dollarVol20dMio": 744.2
     },
     "SCHW": {
-      "close": 90.51,
+      "close": 90.53,
       "datum": "2026-12-03",
       "mom12_1": -0.66,
-      "dist52wHochPct": -20.97,
+      "dist52wHochPct": -20.96,
       "sma200": 96.51,
       "ueberSma200": false,
       "atr14": 2.25,
       "atrPct": 2.49,
-      "volRatio": 0.84,
-      "dollarVol20dMio": 868.9
+      "volRatio": 1.03,
+      "dollarVol20dMio": 877.9
     },
     "AXP": {
-      "close": 313.18,
+      "close": 313.06,
       "datum": "2026-12-03",
       "mom12_1": -9.65,
-      "dist52wHochPct": -19.18,
+      "dist52wHochPct": -19.21,
       "sma200": 321.78,
       "ueberSma200": false,
       "atr14": 6.69,
       "atrPct": 2.14,
-      "volRatio": 0.6,
-      "dollarVol20dMio": 845.7
+      "volRatio": 0.86,
+      "dollarVol20dMio": 856.8
     },
     "PYPL": {
       "close": 58.03,
@@ -707,8 +707,8 @@
       "ueberSma200": true,
       "atr14": 1.71,
       "atrPct": 2.95,
-      "volRatio": 0.89,
-      "dollarVol20dMio": 553.3
+      "volRatio": 0.91,
+      "dollarVol20dMio": 553.7
     },
     "INTU": {
       "close": 272.51,
@@ -719,20 +719,20 @@
       "ueberSma200": false,
       "atr14": 14.06,
       "atrPct": 5.16,
-      "volRatio": 0.99,
-      "dollarVol20dMio": 951.9
+      "volRatio": 1.02,
+      "dollarVol20dMio": 953.2
     },
     "NOW": {
-      "close": 87.74,
+      "close": 87.75,
       "datum": "2026-12-03",
       "mom12_1": -34.68,
       "dist52wHochPct": -49.86,
-      "sma200": 112.7,
+      "sma200": 112.71,
       "ueberSma200": false,
-      "atr14": 4.44,
-      "atrPct": 5.06,
-      "volRatio": 1.45,
-      "dollarVol20dMio": 1457.3
+      "atr14": 4.45,
+      "atrPct": 5.07,
+      "volRatio": 1.69,
+      "dollarVol20dMio": 1476.3
     },
     "PANW": {
       "close": 461.91,
@@ -743,20 +743,20 @@
       "ueberSma200": true,
       "atr14": 26.51,
       "atrPct": 5.74,
-      "volRatio": 1.96,
-      "dollarVol20dMio": 4150.2
+      "volRatio": 2.2,
+      "dollarVol20dMio": 4205.0
     },
     "ANET": {
-      "close": 201.12,
+      "close": 201.15,
       "datum": "2026-12-03",
       "mom12_1": 39.66,
-      "dist52wHochPct": -7.5,
+      "dist52wHochPct": -7.48,
       "sma200": 170.28,
       "ueberSma200": true,
       "atr14": 13.42,
       "atrPct": 6.67,
-      "volRatio": 0.8,
-      "dollarVol20dMio": 1808.5
+      "volRatio": 1.12,
+      "dollarVol20dMio": 1839.0
     },
     "MU": {
       "close": 761.1,
@@ -767,8 +767,8 @@
       "ueberSma200": false,
       "atr14": 67.04,
       "atrPct": 8.81,
-      "volRatio": 0.87,
-      "dollarVol20dMio": 29416.8
+      "volRatio": 0.89,
+      "dollarVol20dMio": 29450.2
     },
     "LRCX": {
       "close": 210.94,
@@ -779,8 +779,8 @@
       "ueberSma200": false,
       "atr14": 16.47,
       "atrPct": 7.81,
-      "volRatio": 0.68,
-      "dollarVol20dMio": 3027.4
+      "volRatio": 0.81,
+      "dollarVol20dMio": 3048.1
     },
     "AMAT": {
       "close": 344.08,
@@ -791,8 +791,8 @@
       "ueberSma200": false,
       "atr14": 25.75,
       "atrPct": 7.48,
-      "volRatio": 0.55,
-      "dollarVol20dMio": 3107.0
+      "volRatio": 0.66,
+      "dollarVol20dMio": 3124.0
     },
     "KLAC": {
       "close": 154.29,
@@ -803,8 +803,8 @@
       "ueberSma200": false,
       "atr14": 11.02,
       "atrPct": 7.14,
-      "volRatio": 0.56,
-      "dollarVol20dMio": 2238.9
+      "volRatio": 0.59,
+      "dollarVol20dMio": 2242.8
     },
     "SNPS": {
       "close": 425.95,
@@ -815,8 +815,8 @@
       "ueberSma200": false,
       "atr14": 19.26,
       "atrPct": 4.52,
-      "volRatio": 0.88,
-      "dollarVol20dMio": 706.0
+      "volRatio": 0.89,
+      "dollarVol20dMio": 706.7
     },
     "CDNS": {
       "close": 306.2,
@@ -827,8 +827,8 @@
       "ueberSma200": false,
       "atr14": 14.2,
       "atrPct": 4.64,
-      "volRatio": 0.99,
-      "dollarVol20dMio": 632.6
+      "volRatio": 1.0,
+      "dollarVol20dMio": 633.2
     },
     "CEG": {
       "close": 263.5,
@@ -839,35 +839,35 @@
       "ueberSma200": false,
       "atr14": 12.02,
       "atrPct": 4.56,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 1052.8
+      "volRatio": 0.57,
+      "dollarVol20dMio": 1054.9
     },
     "VST": {
-      "close": 133.76,
+      "close": 133.72,
       "datum": "2026-12-03",
       "mom12_1": -29.92,
-      "dist52wHochPct": -26.73,
+      "dist52wHochPct": -26.75,
       "sma200": 149.84,
       "ueberSma200": false,
-      "atr14": 5.76,
+      "atr14": 5.77,
       "atrPct": 4.31,
-      "volRatio": 0.51,
-      "dollarVol20dMio": 734.5
+      "volRatio": 0.62,
+      "dollarVol20dMio": 738.4
     },
     "NEE": {
-      "close": 87.47,
+      "close": 87.44,
       "datum": "2026-12-03",
       "mom12_1": 4.12,
-      "dist52wHochPct": -11.42,
+      "dist52wHochPct": -11.45,
       "sma200": 87.04,
       "ueberSma200": true,
       "atr14": 1.44,
       "atrPct": 1.65,
-      "volRatio": 0.63,
-      "dollarVol20dMio": 986.2
+      "volRatio": 0.8,
+      "dollarVol20dMio": 994.8
     },
     "DUK": {
-      "close": 131.36,
+      "close": 131.35,
       "datum": "2026-12-03",
       "mom12_1": 9.25,
       "dist52wHochPct": -2.33,
@@ -875,20 +875,20 @@
       "ueberSma200": true,
       "atr14": 1.99,
       "atrPct": 1.52,
-      "volRatio": 0.61,
-      "dollarVol20dMio": 672.2
+      "volRatio": 0.88,
+      "dollarVol20dMio": 681.3
     },
     "SO": {
-      "close": 96.12,
+      "close": 96.15,
       "datum": "2026-12-03",
       "mom12_1": 5.84,
-      "dist52wHochPct": -3.47,
+      "dist52wHochPct": -3.44,
       "sma200": 92.91,
       "ueberSma200": true,
       "atr14": 1.54,
       "atrPct": 1.6,
-      "volRatio": 0.44,
-      "dollarVol20dMio": 784.8
+      "volRatio": 0.68,
+      "dollarVol20dMio": 794.8
     },
     "LIN": {
       "close": 528.14,
@@ -897,34 +897,34 @@
       "dist52wHochPct": -3.66,
       "sma200": 500.14,
       "ueberSma200": true,
-      "atr14": 9.68,
+      "atr14": 9.69,
       "atrPct": 1.83,
-      "volRatio": 0.72,
-      "dollarVol20dMio": 1171.9
+      "volRatio": 0.86,
+      "dollarVol20dMio": 1180.1
     },
     "FCX": {
-      "close": 53.83,
+      "close": 53.82,
       "datum": "2026-12-03",
       "mom12_1": 40.58,
-      "dist52wHochPct": -32.92,
+      "dist52wHochPct": -32.93,
       "sma200": 64.48,
       "ueberSma200": false,
       "atr14": 2.93,
       "atrPct": 5.44,
-      "volRatio": 0.52,
-      "dollarVol20dMio": 920.8
+      "volRatio": 0.6,
+      "dollarVol20dMio": 924.4
     },
     "NEM": {
-      "close": 110.86,
+      "close": 110.84,
       "datum": "2026-12-03",
       "mom12_1": 31.75,
-      "dist52wHochPct": -18.05,
+      "dist52wHochPct": -18.07,
       "sma200": 111.24,
       "ueberSma200": false,
       "atr14": 4.77,
       "atrPct": 4.3,
-      "volRatio": 0.68,
-      "dollarVol20dMio": 861.9
+      "volRatio": 0.93,
+      "dollarVol20dMio": 873.0
     },
     "COP": {
       "close": 137.51,
@@ -935,8 +935,8 @@
       "ueberSma200": true,
       "atr14": 3.56,
       "atrPct": 2.59,
-      "volRatio": 0.62,
-      "dollarVol20dMio": 954.0
+      "volRatio": 0.78,
+      "dollarVol20dMio": 962.3
     },
     "SLB": {
       "close": 49.15,
@@ -947,8 +947,8 @@
       "ueberSma200": false,
       "atr14": 1.58,
       "atrPct": 3.21,
-      "volRatio": 0.7,
-      "dollarVol20dMio": 501.2
+      "volRatio": 0.9,
+      "dollarVol20dMio": 506.5
     },
     "EOG": {
       "close": 149.75,
@@ -959,32 +959,32 @@
       "ueberSma200": true,
       "atr14": 3.88,
       "atrPct": 2.59,
-      "volRatio": 0.52,
-      "dollarVol20dMio": 587.8
+      "volRatio": 0.74,
+      "dollarVol20dMio": 594.5
     },
     "HPE": {
-      "close": 48.02,
+      "close": 48.01,
       "datum": "2026-12-03",
       "mom12_1": 125.02,
-      "dist52wHochPct": -34.72,
+      "dist52wHochPct": -34.73,
       "sma200": 43.58,
       "ueberSma200": true,
       "atr14": 3.75,
-      "atrPct": 7.81,
-      "volRatio": 0.8,
-      "dollarVol20dMio": 964.0
+      "atrPct": 7.82,
+      "volRatio": 0.94,
+      "dollarVol20dMio": 970.7
     },
     "IBM": {
-      "close": 274.86,
+      "close": 274.67,
       "datum": "2026-12-03",
       "mom12_1": -15.96,
-      "dist52wHochPct": -17.33,
+      "dist52wHochPct": -17.38,
       "sma200": 243.87,
       "ueberSma200": true,
       "atr14": 8.49,
       "atrPct": 3.09,
-      "volRatio": 2.44,
-      "dollarVol20dMio": 1319.4
+      "volRatio": 2.78,
+      "dollarVol20dMio": 1344.3
     },
     "CSCO": {
       "close": 109.06,
@@ -995,32 +995,32 @@
       "ueberSma200": true,
       "atr14": 4.3,
       "atrPct": 3.94,
-      "volRatio": 1.33,
-      "dollarVol20dMio": 2594.9
+      "volRatio": 1.43,
+      "dollarVol20dMio": 2608.7
     },
     "T": {
-      "close": 22.88,
+      "close": 22.89,
       "datum": "2026-12-03",
       "mom12_1": -13.78,
-      "dist52wHochPct": -22.3,
+      "dist52wHochPct": -22.25,
       "sma200": 24.57,
       "ueberSma200": false,
       "atr14": 0.53,
       "atrPct": 2.31,
-      "volRatio": 0.73,
-      "dollarVol20dMio": 972.9
+      "volRatio": 0.92,
+      "dollarVol20dMio": 983.0
     },
     "VZ": {
-      "close": 47.42,
+      "close": 47.43,
       "datum": "2026-12-03",
       "mom12_1": 13.52,
-      "dist52wHochPct": -8.24,
+      "dist52wHochPct": -8.22,
       "sma200": 47.12,
       "ueberSma200": true,
       "atr14": 0.94,
       "atrPct": 1.99,
-      "volRatio": 0.52,
-      "dollarVol20dMio": 919.8
+      "volRatio": 0.68,
+      "dollarVol20dMio": 927.5
     },
     "TMUS": {
       "close": 168.72,
@@ -1031,8 +1031,8 @@
       "ueberSma200": false,
       "atr14": 4.39,
       "atrPct": 2.6,
-      "volRatio": 0.62,
-      "dollarVol20dMio": 841.4
+      "volRatio": 0.65,
+      "dollarVol20dMio": 842.6
     },
     "BKNG": {
       "close": 147.92,
@@ -1043,8 +1043,8 @@
       "ueberSma200": false,
       "atr14": 4.87,
       "atrPct": 3.29,
-      "volRatio": 0.72,
-      "dollarVol20dMio": 967.2
+      "volRatio": 0.81,
+      "dollarVol20dMio": 971.9
     },
     "ABNB": {
       "close": 182.18,
@@ -1055,20 +1055,20 @@
       "ueberSma200": true,
       "atr14": 6.17,
       "atrPct": 3.39,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 1013.8
+      "volRatio": 0.54,
+      "dollarVol20dMio": 1014.6
     },
     "UBER": {
-      "close": 65.35,
+      "close": 65.34,
       "datum": "2026-12-03",
       "mom12_1": -22.95,
-      "dist52wHochPct": -29.57,
+      "dist52wHochPct": -29.58,
       "sma200": 72.14,
       "ueberSma200": false,
       "atr14": 2.39,
       "atrPct": 3.65,
-      "volRatio": 0.92,
-      "dollarVol20dMio": 1196.1
+      "volRatio": 1.03,
+      "dollarVol20dMio": 1203.0
     },
     "PLTR": {
       "close": 181.77,
@@ -1079,22 +1079,22 @@
       "ueberSma200": true,
       "atr14": 9.29,
       "atrPct": 5.11,
-      "volRatio": 0.6,
-      "dollarVol20dMio": 4072.7
+      "volRatio": 0.68,
+      "dollarVol20dMio": 4090.5
     }
   },
   "etfs": {
     "SPY": {
-      "close": 739.27,
+      "close": 739.18,
       "datum": "2026-12-03",
       "mom12_1": 12.12,
-      "dist52wHochPct": -5.42,
+      "dist52wHochPct": -5.43,
       "sma200": 734.43,
       "ueberSma200": true,
       "atr14": 15.48,
       "atrPct": 2.09,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 46130.8
+      "volRatio": 0.59,
+      "dollarVol20dMio": 46248.0
     },
     "QQQ": {
       "close": 672.16,
@@ -1105,20 +1105,20 @@
       "ueberSma200": false,
       "atr14": 21.02,
       "atrPct": 3.13,
-      "volRatio": 0.59,
-      "dollarVol20dMio": 40474.3
+      "volRatio": 0.65,
+      "dollarVol20dMio": 40597.1
     },
     "IWM": {
-      "close": 276.69,
+      "close": 276.71,
       "datum": "2026-12-03",
       "mom12_1": 13.78,
-      "dist52wHochPct": -9.34,
+      "dist52wHochPct": -9.33,
       "sma200": 279.9,
       "ueberSma200": false,
       "atr14": 5.64,
       "atrPct": 2.04,
-      "volRatio": 0.67,
-      "dollarVol20dMio": 7470.5
+      "volRatio": 0.69,
+      "dollarVol20dMio": 7478.9
     },
     "TQQQ": {
       "close": 53.67,
@@ -1129,18 +1129,18 @@
       "ueberSma200": false,
       "atr14": 4.73,
       "atrPct": 8.81,
-      "volRatio": 0.67,
-      "dollarVol20dMio": 6361.0
+      "volRatio": 0.69,
+      "dollarVol20dMio": 6365.1
     },
     "VIX": {
-      "close": 18.63,
-      "datum": "2026-12-03",
-      "mom12_1": 69.15,
-      "dist52wHochPct": -53.46,
-      "sma200": 18.82,
-      "ueberSma200": false,
-      "atr14": 6.12,
-      "atrPct": 32.86,
+      "close": 20.48,
+      "datum": "2026-12-04",
+      "mom12_1": 51.45,
+      "dist52wHochPct": -48.84,
+      "sma200": 18.83,
+      "ueberSma200": true,
+      "atr14": 5.97,
+      "atrPct": 29.14,
       "volRatio": null,
       "dollarVol20dMio": null
     },
@@ -1160,7 +1160,7 @@
   "regime": {
     "spyZone": "neutral",
     "qqqZone": "neutral",
-    "vixClose": 18.63,
+    "vixClose": 20.48,
     "vixUnter25": true
   },
   "fehler": [],
@@ -1269,11 +1269,15 @@
   "volumenSpikes": [
     {
       "ticker": "CRM",
-      "volRatio": 2.76
+      "volRatio": 2.91
     },
     {
       "ticker": "IBM",
-      "volRatio": 2.44
+      "volRatio": 2.78
+    },
+    {
+      "ticker": "PANW",
+      "volRatio": 2.2
     }
   ]
 }
