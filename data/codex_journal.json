@@ -4,7 +4,7 @@
     "status": "ALPACA PAPER (ALPACA_CODEX)",
     "alpaca": true,
     "hinweis": "CODEX - Challenger gegen SOLID und RISK. Ziel: risikoadjustierte Outperformance durch Quality-Momentum, Anti-Crowding und strengere Entry-Bestaetigung.",
-    "hinweisLetzterLauf": "CODEX No-Trade 2026-12-04 fuer Snapshot 2026-12-03: spyZone_neutral, verlustserien_bremse"
+    "hinweisLetzterLauf": "CODEX No-Trade 2026-12-05 fuer Snapshot 2026-12-04: spyZone_neutral, verlustserien_bremse"
   },
   "positionen": [],
   "trades": [
@@ -3293,6 +3293,32 @@
         "entry": 468.54,
         "stop": 402.26,
         "tp": 634.22,
+        "crv": 2.5,
+        "maxHaltezeitTage": 12,
+        "referencePenalty": 0.0
+      }
+    },
+    {
+      "datum": "2026-12-05T08:26:13.290944+00:00",
+      "snapshotAsOf": "2026-12-04",
+      "aktion": "no_trade",
+      "gruende": [
+        "spyZone_neutral",
+        "verlustserien_bremse"
+      ],
+      "topKandidat": {
+        "ticker": "PANW",
+        "cluster": "mega_tech",
+        "score": 57.17,
+        "mom12_1": 60.81,
+        "dist52wHochPct": -1.62,
+        "atrPct": 5.71,
+        "volRatio": 1.05,
+        "close": 466.61,
+        "atr14": 26.63,
+        "entry": 473.27,
+        "stop": 406.69,
+        "tp": 639.71,
         "crv": 2.5,
         "maxHaltezeitTage": 12,
         "referencePenalty": 0.0
