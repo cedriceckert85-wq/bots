@@ -4,7 +4,7 @@
     "status": "ALPACA PAPER (ALPACA_CODEX)",
     "alpaca": true,
     "hinweis": "CODEX - Challenger gegen SOLID und RISK. Ziel: risikoadjustierte Outperformance durch Quality-Momentum, Anti-Crowding und strengere Entry-Bestaetigung.",
-    "hinweisLetzterLauf": "CODEX No-Trade 2026-12-11 fuer Snapshot 2026-12-10: spyZone_risk_off, verlustserien_bremse"
+    "hinweisLetzterLauf": "CODEX No-Trade 2026-12-12 fuer Snapshot 2026-12-11: spyZone_risk_off, verlustserien_bremse"
   },
   "positionen": [],
   "trades": [
@@ -3423,6 +3423,32 @@
         "entry": 445.99,
         "stop": 377.33,
         "tp": 617.61,
+        "crv": 2.5,
+        "maxHaltezeitTage": 12,
+        "referencePenalty": 0.0
+      }
+    },
+    {
+      "datum": "2026-12-12T15:04:52.612270+00:00",
+      "snapshotAsOf": "2026-12-11",
+      "aktion": "no_trade",
+      "gruende": [
+        "spyZone_risk_off",
+        "verlustserien_bremse"
+      ],
+      "topKandidat": {
+        "ticker": "ABNB",
+        "cluster": "consumer",
+        "score": 58.06,
+        "mom12_1": 41.51,
+        "dist52wHochPct": -4.17,
+        "atrPct": 2.96,
+        "volRatio": 1.04,
+        "close": 189.61,
+        "atr14": 5.62,
+        "entry": 191.02,
+        "stop": 176.97,
+        "tp": 226.14,
         "crv": 2.5,
         "maxHaltezeitTage": 12,
         "referencePenalty": 0.0
