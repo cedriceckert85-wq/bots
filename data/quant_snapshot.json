@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-29T03:56:13Z",
+  "generatedAtUtc": "2026-12-30T02:06:09Z",
   "asOf": "2026-12-28",
   "ticker": {
     "AAPL": {
@@ -12,7 +12,7 @@
       "atr14": 6.33,
       "atrPct": 1.84,
       "volRatio": 0.53,
-      "dollarVol20dMio": 14844.6
+      "dollarVol20dMio": 14844.9
     },
     "MSFT": {
       "close": 463.73,
@@ -24,7 +24,7 @@
       "atr14": 13.1,
       "atrPct": 2.83,
       "volRatio": 0.41,
-      "dollarVol20dMio": 12533.8
+      "dollarVol20dMio": 12534.6
     },
     "NVDA": {
       "close": 141.85,
@@ -36,7 +36,7 @@
       "atr14": 6.51,
       "atrPct": 4.59,
       "volRatio": 0.54,
-      "dollarVol20dMio": 37015.5
+      "dollarVol20dMio": 37024.6
     },
     "AMZN": {
       "close": 274.04,
@@ -47,8 +47,8 @@
       "ueberSma200": true,
       "atr14": 6.08,
       "atrPct": 2.22,
-      "volRatio": 0.53,
-      "dollarVol20dMio": 10913.7
+      "volRatio": 0.54,
+      "dollarVol20dMio": 10914.0
     },
     "GOOGL": {
       "close": 290.16,
@@ -60,7 +60,7 @@
       "atr14": 8.05,
       "atrPct": 2.78,
       "volRatio": 0.5,
-      "dollarVol20dMio": 9844.9
+      "dollarVol20dMio": 9845.7
     },
     "META": {
       "close": 729.11,
@@ -72,7 +72,7 @@
       "atr14": 22.78,
       "atrPct": 3.12,
       "volRatio": 0.62,
-      "dollarVol20dMio": 10185.5
+      "dollarVol20dMio": 10186.2
     },
     "AVGO": {
       "close": 404.12,
@@ -84,7 +84,7 @@
       "atr14": 16.96,
       "atrPct": 4.2,
       "volRatio": 0.47,
-      "dollarVol20dMio": 13627.7
+      "dollarVol20dMio": 13628.9
     },
     "TSLA": {
       "close": 385.83,
@@ -96,7 +96,7 @@
       "atr14": 14.41,
       "atrPct": 3.73,
       "volRatio": 0.65,
-      "dollarVol20dMio": 12937.0
+      "dollarVol20dMio": 12938.5
     },
     "BRK-B": {
       "close": 589.19,
@@ -228,7 +228,7 @@
       "atr14": 2.13,
       "atrPct": 1.71,
       "volRatio": 0.76,
-      "dollarVol20dMio": 3004.2
+      "dollarVol20dMio": 3004.3
     },
     "PG": {
       "close": 175.35,
@@ -288,7 +288,7 @@
       "atr14": 5.6,
       "atrPct": 4.76,
       "volRatio": 0.42,
-      "dollarVol20dMio": 4377.2
+      "dollarVol20dMio": 4377.6
     },
     "CRM": {
       "close": 156.03,
@@ -324,7 +324,7 @@
       "atr14": 28.72,
       "atrPct": 5.93,
       "volRatio": 0.6,
-      "dollarVol20dMio": 11845.8
+      "dollarVol20dMio": 11847.6
     },
     "QCOM": {
       "close": 164.41,
@@ -360,7 +360,7 @@
       "atr14": 3.1,
       "atrPct": 5.31,
       "volRatio": 0.77,
-      "dollarVol20dMio": 5379.9
+      "dollarVol20dMio": 5380.7
     },
     "NFLX": {
       "close": 64.6,
@@ -372,7 +372,7 @@
       "atr14": 1.91,
       "atrPct": 2.96,
       "volRatio": 0.66,
-      "dollarVol20dMio": 2619.3
+      "dollarVol20dMio": 2619.5
     },
     "DIS": {
       "close": 135.3,
@@ -419,7 +419,7 @@
       "ueberSma200": true,
       "atr14": 1.38,
       "atrPct": 1.46,
-      "volRatio": 0.5,
+      "volRatio": 0.51,
       "dollarVol20dMio": 1761.0
     },
     "MCD": {
@@ -444,7 +444,7 @@
       "atr14": 0.99,
       "atrPct": 2.95,
       "volRatio": 0.76,
-      "dollarVol20dMio": 850.0
+      "dollarVol20dMio": 850.1
     },
     "SBUX": {
       "close": 107.89,
@@ -636,7 +636,7 @@
       "atr14": 0.96,
       "atrPct": 2.03,
       "volRatio": 0.4,
-      "dollarVol20dMio": 2136.9
+      "dollarVol20dMio": 2137.0
     },
     "WFC": {
       "close": 79.61,
@@ -732,7 +732,7 @@
       "atr14": 2.9,
       "atrPct": 3.65,
       "volRatio": 0.57,
-      "dollarVol20dMio": 1542.3
+      "dollarVol20dMio": 1542.4
     },
     "PANW": {
       "close": 500.11,
@@ -767,8 +767,8 @@
       "ueberSma200": false,
       "atr14": 52.87,
       "atrPct": 7.08,
-      "volRatio": 0.64,
-      "dollarVol20dMio": 28104.0
+      "volRatio": 0.65,
+      "dollarVol20dMio": 28110.8
     },
     "LRCX": {
       "close": 185.93,
@@ -780,7 +780,7 @@
       "atr14": 10.6,
       "atrPct": 5.7,
       "volRatio": 0.77,
-      "dollarVol20dMio": 2269.0
+      "dollarVol20dMio": 2269.2
     },
     "AMAT": {
       "close": 303.99,
@@ -792,7 +792,7 @@
       "atr14": 17.12,
       "atrPct": 5.63,
       "volRatio": 0.86,
-      "dollarVol20dMio": 2213.6
+      "dollarVol20dMio": 2213.8
     },
     "KLAC": {
       "close": 141.76,
@@ -996,7 +996,7 @@
       "atr14": 4.77,
       "atrPct": 3.61,
       "volRatio": 0.77,
-      "dollarVol20dMio": 4230.6
+      "dollarVol20dMio": 4230.7
     },
     "T": {
       "close": 24.48,
@@ -1080,7 +1080,7 @@
       "atr14": 7.67,
       "atrPct": 3.71,
       "volRatio": 0.69,
-      "dollarVol20dMio": 3924.8
+      "dollarVol20dMio": 3925.1
     }
   },
   "etfs": {
@@ -1094,7 +1094,7 @@
       "atr14": 11.42,
       "atrPct": 1.55,
       "volRatio": 0.73,
-      "dollarVol20dMio": 38493.6
+      "dollarVol20dMio": 38495.8
     },
     "QQQ": {
       "close": 678.67,
@@ -1106,7 +1106,7 @@
       "atr14": 14.37,
       "atrPct": 2.12,
       "volRatio": 0.64,
-      "dollarVol20dMio": 29768.3
+      "dollarVol20dMio": 29773.6
     },
     "IWM": {
       "close": 267.21,
@@ -1118,7 +1118,7 @@
       "atr14": 4.1,
       "atrPct": 1.53,
       "volRatio": 0.56,
-      "dollarVol20dMio": 6104.2
+      "dollarVol20dMio": 6104.3
     },
     "TQQQ": {
       "close": 54.01,
@@ -1129,30 +1129,30 @@
       "ueberSma200": false,
       "atr14": 3.18,
       "atrPct": 5.89,
-      "volRatio": 0.62,
-      "dollarVol20dMio": 4731.1
+      "volRatio": 0.63,
+      "dollarVol20dMio": 4733.1
     },
     "VIX": {
-      "close": 15.43,
-      "datum": "2026-12-28",
-      "mom12_1": 59.26,
-      "dist52wHochPct": -61.45,
-      "sma200": 18.62,
+      "close": 15.55,
+      "datum": "2026-12-29",
+      "mom12_1": 51.34,
+      "dist52wHochPct": -61.15,
+      "sma200": 18.57,
       "ueberSma200": false,
-      "atr14": 2.9,
-      "atrPct": 18.81,
+      "atr14": 2.79,
+      "atrPct": 17.93,
       "volRatio": null,
       "dollarVol20dMio": null
     },
     "IRX": {
-      "close": 4.31,
-      "datum": "2026-12-28",
-      "mom12_1": 17.22,
-      "dist52wHochPct": -0.69,
-      "sma200": 3.82,
+      "close": 4.32,
+      "datum": "2026-12-29",
+      "mom12_1": 17.21,
+      "dist52wHochPct": -0.64,
+      "sma200": 3.83,
       "ueberSma200": true,
       "atr14": 0.02,
-      "atrPct": 0.39,
+      "atrPct": 0.42,
       "volRatio": null,
       "dollarVol20dMio": null
     }
@@ -1160,7 +1160,7 @@
   "regime": {
     "spyZone": "neutral",
     "qqqZone": "neutral",
-    "vixClose": 15.43,
+    "vixClose": 15.55,
     "vixUnter25": true
   },
   "fehler": [],
